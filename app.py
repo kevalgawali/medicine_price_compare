@@ -10,7 +10,7 @@ def getMedicines(medName):
     params = {
         "engine": "google_shopping",
         "q": medName,
-        "api_key": "ynB5FW3YJVncGdhBztXJrtw2",
+        "api_key": "API KEY",
         "gl":"in",
     }
     response = requests.get(url, params=params)
@@ -97,4 +97,5 @@ if(medName is not None):
         fig,ax=plt.subplots()
         ax.pie(medData["price"],labels=medData["company"],shadow=True)
         ax.axis("equal")
+
         st.pyplot(fig)
